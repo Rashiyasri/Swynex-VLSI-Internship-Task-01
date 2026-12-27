@@ -1,0 +1,4 @@
+test_id,validation_type,input_condition,expected_result,observed_result,status
+V01,Normal Input,reset=0 enable=1 A=1 B=1,Output=1,Output=1,PASS
+V02,Missing Input,B=Unknown (X),Output=Unknown (X),Output=Unknown (X),PASS
+V03,Constraint Violation,Invalid value=2,Value rejected as outside binary range,Detected as invalid by testbench check,PASS
